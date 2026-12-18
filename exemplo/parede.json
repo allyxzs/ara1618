@@ -1,0 +1,10 @@
+{
+  "area_m2": 12,
+  "delta_t_k": 18,
+  "thickness_m": 0.15,
+  "conductivity_w_mk": 0.72,
+  "h_w_m2k": 8.5,
+  "emissivity": 0.9,
+  "hot_k": 293.15,
+  "cold_k": 275.15
+}
