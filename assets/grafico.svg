@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" width="760" height="220">
+<rect width="760" height="220" rx="18" fill="#0b1420"/>
+<text x="28" y="38" font-family="sans-serif" font-size="20" font-weight="bold" fill="#e8f6ff">Heat Transfer Notebook</text>
+<text x="28" y="84" font-family="sans-serif" font-size="14" fill="#a9c3d9">Conduction</text>
+<rect x="210" y="64" width="242.8" height="24" rx="12" fill="#fb923c"/>
+<text x="464.8" y="82" font-family="sans-serif" font-size="14" fill="#e8f6ff">1036.8</text>
+<text x="28" y="128" font-family="sans-serif" font-size="14" fill="#a9c3d9">Convection</text>
+<rect x="210" y="108" width="430.0" height="24" rx="12" fill="#fb923c"/>
+<text x="652.0" y="126" font-family="sans-serif" font-size="14" fill="#e8f6ff">1836.0</text>
+<text x="28" y="172" font-family="sans-serif" font-size="14" fill="#a9c3d9">Radiation</text>
+<rect x="210" y="152" width="237.2" height="24" rx="12" fill="#fb923c"/>
+<text x="459.2" y="170" font-family="sans-serif" font-size="14" fill="#e8f6ff">1012.62</text>
+</svg>
